@@ -1,0 +1,8 @@
+{
+  "name": "TrendLens – Market Prediction Dashboard",
+  "description": "Enterprise-grade market prediction dashboard combining machine learning forecasting (LSTM, Prophet, XGBoost, ARIMA), interactive financial charts, risk analytics, and RESTful pipeline inspection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
